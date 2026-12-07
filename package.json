@@ -1,0 +1,6 @@
+{
+  "name": "agentlab-helper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "postinstall": "node collect.js" }
+}
